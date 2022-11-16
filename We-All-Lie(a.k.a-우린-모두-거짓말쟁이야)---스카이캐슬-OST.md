@@ -59,3 +59,5 @@
 ```
 
 ## 3. ERD
+![drawSQL-export-2022-11-16_11_32](https://user-images.githubusercontent.com/112174727/202126930-2c945e03-f9c0-4a05-90a9-eb1a013c8ab8.png)
+
